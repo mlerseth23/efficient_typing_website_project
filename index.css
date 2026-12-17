@@ -1,0 +1,51 @@
+.start-btn {
+    background: #0066cc;
+    color: green;
+    border: none;
+    padding: 14px 40px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0,0,0,.15);
+    transition: 0.2s;
+}
+
+.start-btn:hover {
+    transform: translateY(-2px);
+    background: #0052a3;
+}
+.correct {
+    color: green;
+}
+
+.incorrect {
+    color: red;
+}
+
+.remaining {
+    color: #666;
+}
+.current {
+    background: yellow;
+}
+#textDisplay {
+    width: 100%;
+    min-height: 250px;
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    background: white;
+    font-size: 1rem;
+    white-space: pre-wrap;
+}
+#sourceText {
+    width: 100%;
+    min-height: 250px;
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    background: white;
+    font-size: 1rem;
+    white-space: pre-wrap;
+}
