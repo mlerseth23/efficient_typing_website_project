@@ -133,6 +133,7 @@ function updateStats() {
     source = "";
 
     sourceText.value = "";
+    sourceText.readOnly = false;
     
     sourceText.style.display = "block";
     textDisplay.style.display = "none";
