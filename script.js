@@ -122,26 +122,30 @@ function updateStats() {
     accuracyDisplay.textContent = accuracy; //accuracy display(accuracyDisplay) on html page is updated with local variable accuracy
     wpmDisplay.textContent = wpm;
 
-    if (typedHistory.length >= source.length) { //if typedHistory becomes greater or equal to source length test is over
-        testStarted = false; //sets testStarted back to false
+    if (typedHistory.length >= source.length) {
+    testStarted = false;
 
-        alert( //results of test displayed
-            `Finished!\n\nWPM: ${wpm}\nAccuracy: ${accuracy}%`
-        );
+    alert(
+        `Finished!\n\nWPM: ${wpm}\nAccuracy: ${accuracy}%`
+    );
 
+    // Reset the test
     typedHistory = [];
     source = "";
+    currentIndex = 0;
 
+    // Restore the original paste box
     sourceText.value = "";
     sourceText.readOnly = false;
-    
+    sourceText.disabled = false;
+
     sourceText.style.display = "block";
     textDisplay.style.display = "none";
-    
-    sourceText.focus();
-    }
-    renderText(typed);
 
+    // Return focus to the paste box
+    sourceText.focus();
+
+    return;
 }
 
 startButton.addEventListener("click", startTest);
