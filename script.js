@@ -147,7 +147,6 @@ function updateStats() {
 
     return;
     }
-}
 
 startButton.addEventListener("click", startTest);
 textDisplay.addEventListener("keydown", (e) => {
