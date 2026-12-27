@@ -171,15 +171,3 @@ textDisplay.addEventListener("keydown", (e) => {
 
     updateStats(); //calls updateStats function
 });
-
-/*
-    if (e.key === "Shift") {
-
-    typedHistory();
-
-    renderText(typedHistory.join(""));
-
-    return;
-
-textDisplay.addEventListener("input", updateStats);
-*/
