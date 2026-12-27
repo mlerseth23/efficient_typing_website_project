@@ -146,6 +146,7 @@ function updateStats() {
     sourceText.focus();
 
     return;
+    }
 }
 
 startButton.addEventListener("click", startTest);
@@ -170,6 +171,7 @@ textDisplay.addEventListener("keydown", (e) => {
 
     updateStats(); //calls updateStats function
 });
+
 /*
     if (e.key === "Shift") {
 
